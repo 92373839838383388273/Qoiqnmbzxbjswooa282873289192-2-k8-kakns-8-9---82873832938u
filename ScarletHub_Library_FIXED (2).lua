@@ -1576,7 +1576,7 @@ function redzlib:MakeWindow(Configs)
         Size = UDim2.new(1, -28, 1, 0),
         Position = UDim2.new(0, 26, 0, 0),
         BackgroundTransparency = 1,
-        Text = "Scarlet Hub v1.0\nFeito com ♥ por Scarlet",
+        Text = "Bem vindo(a) ao nosso hub",
         Font = Enum.Font.Gotham,
         TextSize = 10,
         TextColor3 = Color3.fromRGB(255, 90, 90),
